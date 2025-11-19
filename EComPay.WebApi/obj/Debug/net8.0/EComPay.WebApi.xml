@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>EComPay.WebApi</name>
+    </assembly>
+    <members>
+        <member name="M:EComPay.WebApi.Controllers.OrderController.CreateAsync(EComPay.Application.Contracts.AddOrderDto)">
+            <summary>
+            Creates a new order and attempts balance reservation.
+            </summary>
+        </member>
+        <member name="M:EComPay.WebApi.Controllers.OrderController.CompleteAsync(System.String)">
+            <summary>
+            Completes an existing order by finalizing payment.
+            </summary>
+        </member>
+        <member name="M:EComPay.WebApi.Controllers.ProductController.GetAllAsync">
+            <summary>
+            Retrieves all active products.
+            </summary>
+        </member>
+    </members>
+</doc>

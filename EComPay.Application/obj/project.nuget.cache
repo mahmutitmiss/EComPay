@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "Kxjf8I4e+zZVCSjRvy3Wy30QVqK17EboBAtsoE0pDh2czZtwPw13OtmTPoH7oS5Qvc+CG2293RWiZWaY/O1NMg==",
+  "success": true,
+  "projectFilePath": "C:\\CaseForBpn\\EComPay\\EComPay.Application\\EComPay.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\pc\\.nuget\\packages\\fluentvalidation\\12.1.0\\fluentvalidation.12.1.0.nupkg.sha512",
+    "C:\\Users\\pc\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.0\\microsoft.extensions.dependencyinjection.abstractions.10.0.0.nupkg.sha512",
+    "C:\\Users\\pc\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\10.0.0\\microsoft.extensions.logging.abstractions.10.0.0.nupkg.sha512",
+    "C:\\Users\\pc\\.nuget\\packages\\system.diagnostics.diagnosticsource\\10.0.0\\system.diagnostics.diagnosticsource.10.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "LyRRQYphN6ozyJXvivHgr6+U/0HkdbgsXhTUNT7/yew=",
+  "Source": "EComPay.WebApi",
+  "BasePath": "_content/EComPay.WebApi",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
